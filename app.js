@@ -1,0 +1,1 @@
+function sendMsg(e){ e.preventDefault(); const n=document.getElementById('nameIn').value; alert('Thanks ' + n + '! Your inquiry has been received.'); e.target.reset(); }
